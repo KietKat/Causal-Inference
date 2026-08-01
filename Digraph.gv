@@ -1,0 +1,6 @@
+digraph {
+	W -> T
+	W -> Y
+	T -> Y
+	Z -> T
+}
